@@ -1,0 +1,1 @@
+# Group24_Handwritten-Text-Recognition-and-Automatic-Grammar-Correction
